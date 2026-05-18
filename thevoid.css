@@ -1,0 +1,94 @@
+body{
+	font-family: consolas;
+	background-color: #000000;
+}
+#wrapper {
+	min-width: 960px;
+	max-width: 1600px;
+	margin-left: auto;
+	margin-right: auto;
+	background-color: #000000;
+}
+header {
+	color: #4600B6;
+	font-size: 1.75em;
+	font-weight: bold;
+	text-align: center;
+	max-height: 400px;
+	background-image: url(Voidtoken.png); 
+	background-size: 200px; 
+	background-repeat: no-repeat; 
+	background-position: left;
+	border-color: #4600B6;
+	border-width: 10%;
+	border-style: solid;
+}
+nav {
+	color: #FFFF00;
+	font-weight: bold;
+	font-size: 1.5em;
+	text-align: center;
+	padding: 0.2em;
+}
+nav a { text-decoration: none; }
+nav a:link { color: #FFFF00; }
+nav a:visited { color: #A4A400; }
+nav a:hover { color: #FFFFD0; }
+main { height: auto; }
+#primaryinfo {
+	margin-left: 17.3em; 
+	margin-right: 17.3em;
+	font-size: 1.2em; 
+	color: #FF0084; 
+	text-align: center;
+	height: auto;
+	padding: 1em;
+}
+#primaryinfo a:link { color: #FF0084; }
+#primaryinfo a:visited { color: #FF00FF; }
+#primaryinfo a:hover { color: #FF66FF; }
+#leftinfo {
+	max-width: 20em;
+	float: left;
+	color: #0094FF;
+	height: auto;
+	padding: 0.1em;
+	text-align: center;
+}
+#rightinfo {
+	float: right;
+	max-width: 20em;
+	color: #00FF46;
+	padding: 0.1em;
+	height: auto;
+	text-align: center;
+}
+footer {
+	padding: 0.3em;
+	color: #FFFFFF;
+	font-style: italic;
+	text-align: center;
+	font-weight: bold;
+	border-color: #FFFFFF;
+	border-width: 5%;
+	border-style: solid;
+}
+footer a:link { color: #FFFFFF; }
+footer a:visited { color: #D0D0D0; }
+footer a:hover { color: #E0E0E0; }
+@media only screen and (max-width: 1024px) {
+	body { margin: 0; background-image: none; }
+	header { background-image: none; }
+	#wrapper { width: auto; min-width: 0; box-shadow: none; }
+	#leftinfo { display: none; }
+	#rightinfo { display: none; }
+	main { margin: 0; font-size: 90%; }
+}
+@media only screen and (max-width: 768px) {
+	body { margin: 0; background-image: none; }
+	header { background-image: none; }
+	#wrapperreturn { width: auto; min-width: 0; box-shadow: none; }
+	#leftinfo { display: none; }
+	#rightinfo { display: none; }
+	main { margin: 0; font-size: 90%; }
+}
